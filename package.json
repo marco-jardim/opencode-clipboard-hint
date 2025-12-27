@@ -1,0 +1,35 @@
+{
+  "name": "opencode-clipboard-hint",
+  "version": "1.0.0",
+  "description": "OpenCode plugin that shows a toast when an image is in the clipboard",
+  "type": "module",
+  "main": "clipboard-hint.js",
+  "scripts": {
+    "install:global": "cp clipboard-hint.js ~/.config/opencode/plugin/",
+    "install:local": "mkdir -p .opencode/plugin && cp clipboard-hint.js .opencode/plugin/"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "clipboard",
+    "windows",
+    "image",
+    "paste"
+  ],
+  "author": "Marco Jardim",
+  "license": "GPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marco-jardim/opencode-clipboard-hint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marco-jardim/opencode-clipboard-hint/issues"
+  },
+  "homepage": "https://github.com/marco-jardim/opencode-clipboard-hint#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "os": [
+    "win32"
+  ]
+}
